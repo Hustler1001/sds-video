@@ -239,6 +239,33 @@
       "cifra_nel_gancio": true,
       "postId": "cmx0e5sg5000amp8ucdeq02pl",
       "spec": "spec/2026-12-08-500-lire-1982.py"
+    },
+    {
+      "data": "2026-11-30",
+      "ora": "12:00",
+      "tema": "TREND rivalutazione pensioni 2027: +3,2% dal 1/1/2027 (DM 13/11/2026, GU 274 del 24/11/2026), provvisorio; +32/48/64 € lordi su 1.000/1.500/2.000; pieno fino a 2.447,40 €; FOI 2022-2025",
+      "trend": "rivalutazione pensioni 2027",
+      "cifra_nel_gancio": true,
+      "spec": "spec/2026-11-30-rivalutazione-pensioni-2027.py",
+      "postId": "cmx1trvvn0111ms8shpn19q7f"
+    },
+    {
+      "data": "2026-12-09",
+      "ora": "18:00",
+      "tema": "Dal Doc 03 Tasse: nel 1979 solo 39 contribuenti nello scaglione Irpef al 72% (0,00016%); 1974 32 scaglioni 10-72%, 1983 9 scaglioni 18-65%, oggi max 43%",
+      "documentario": "Tasse al 72%",
+      "cifra_nel_gancio": true,
+      "spec": "spec/2026-12-09-irpef-72-39-contribuenti.py",
+      "postId": "cmx1trwuf0112ms8sco7p3k45"
+    },
+    {
+      "data": "2026-12-10",
+      "ora": "18:00",
+      "tema": "Iva: 18,03 € di Iva su 100 € al 22% (10,71 al 12% del 1973); scatti 1973 12%, 1/10/1997 20%, 17/9/2011 21%, 1/10/2013 22%; ridotte 4 e 10%",
+      "documentario": "Tasse al 72% (rimando)",
+      "cifra_nel_gancio": true,
+      "spec": "spec/2026-12-10-iva-dal-12-al-22.py",
+      "postId": "cmx1trxjl0113ms8srquaj1p8"
     }
   ]
 }
