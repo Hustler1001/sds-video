@@ -275,6 +275,31 @@
    "trend": "La famiglia Panini (serie Rai1)",
    "postId": "cmx38v4ih01pvos8kviifo9yl",
    "spec": "spec/2026-12-01-famiglia-panini-10-lire.py"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "12:00",
+   "tema": "TREND Naspi dicembre 2026: indennità di disoccupazione 800 lire al giorno (DL 30/1974), 6,03 € di oggi nel 1974 e 1,07 € nel 1988 (Istat 14,595 e 2,584); Corte cost. 497/1988 la boccia; Naspi 2026 75% fino a 1.456,72 €, tetto 1.584,70 € (INPS circ. 4/2026)",
+   "cifra_nel_gancio": true,
+   "trend": "pagamento Naspi dicembre 2026",
+   "spec": "spec/2026-12-02-naspi-800-lire.py",
+   "postId": "cmx4og5fq01kfog8x9mn3scku"
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "18:00",
+   "tema": "Serie Pensioni allora e oggi: incremento al milione 2002 = 516,46 € (art. 38 L. 448/2001, over 70, 13 mensilità) = 781,92 € di oggi (Istat 1,514) contro trattamento minimo 2026 611,85 € (INPS circ. 153/2025)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-11-milione-al-mese-2002.py",
+   "postId": "cmx4og62l01kgog8xrxr86s7g"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:00",
+   "tema": "100.000 lire del 1985 = 155,51 € di oggi (Istat 3,011), 51,65 al cambio; 1990 118,01, 1995 92,19, 2001 80,10; nuova serie di banconote 1982-1985 (Banca d'Italia)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-12-100mila-lire-1985.py",
+   "postId": "cmx4og6s701khog8xokoe3qwx"
   }
  ]
 }
