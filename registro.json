@@ -300,6 +300,31 @@
    "cifra_nel_gancio": true,
    "spec": "spec/2026-12-12-100mila-lire-1985.py",
    "postId": "cmx4og6s701khog8xokoe3qwx"
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "12:00",
+   "tema": "TREND crollo bitcoin (-10%, sotto 53.000 $, ANSA 3/12/2026): Pizza Day 22/5/2010, 10.000 bitcoin per due pizze (circa 41 $) = 530 milioni oggi, 1,26 miliardi al record di 126.210 $ (6/10/2025); -58% dal record",
+   "trend": "crollo del bitcoin (dicembre 2026)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-05-bitcoin-due-pizze.py",
+   "postId": "cmx8ykna906nzp88wm3tx5nyz"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "18:00",
+   "tema": "Serie Pensioni allora e oggi: pensione sociale 1969 = 12.000 lire al mese x 13 (art. 26 L. 153/1969, 65 anni) = 138,96 € di oggi (Istat 22,4227) contro assegno sociale 2026 546,24 € (INPS, 67 anni)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-13-pensione-sociale-1969.py",
+   "postId": "cmx8yknv006o0p88wan3sdw5s"
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "18:00",
+   "tema": "Natale 1975 in lire: uovo 61 lire, zucchero 416, burro 2.648, salame 3.456, carne di manzo 3.906 = 25,13 € di oggi (Istat tav. 21.3, coeff. 1975 12,4564)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-14-natale-1975-uovo-61-lire.py",
+   "postId": "cmx8ykolb06o1p88w7vtospk8"
   }
  ]
 }
