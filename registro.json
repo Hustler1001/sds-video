@@ -325,6 +325,31 @@
    "cifra_nel_gancio": true,
    "spec": "spec/2026-12-14-natale-1975-uovo-61-lire.py",
    "postId": "cmx8ykolb06o1p88w7vtospk8"
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "12:00",
+   "trend": "tredicesime di dicembre 2026",
+   "tema": "TREND tredicesime 2026: 57,4 miliardi netti (55,8 nel 2025), 48,6 ai consumi record nominale, 1.922 € a famiglia = 3.721.000 lire, regali 8,4 miliardi (-0,5) (stime Confcommercio, ANSA 5/12/2026)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-06-tredicesime-48-miliardi.py",
+   "postId": "cmxadx3fi08plp88wn3vz7yeg"
+  },
+  {
+   "data": "2026-12-15",
+   "ora": "18:00",
+   "tema": "Serie Pensioni allora e oggi: reversibilità 60% al coniuge (80/100 con figli), tagli 25/40/50% dalla L. 335/1995 Tabella F, soglie 2026 23.862,15/31.816,20/39.770,25 €; esempio 1.500 -> 900 -> 675 €",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-15-reversibilita-60.py",
+   "postId": "cmxadx43v08pmp88wms2o7gwt"
+  },
+  {
+   "data": "2026-12-16",
+   "ora": "18:00",
+   "tema": "Sei nato nel 1950? pane 116 lire (2,64 € di oggi), uovo 31, pasta 180, olio di oliva 453, carne di manzo 870 (Istat tav. 21.3, coeff. 1950 44,057)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-16-sei-nato-1950.py",
+   "postId": "cmxadx4r908pnp88wvk35rkiz"
   }
  ]
 }
