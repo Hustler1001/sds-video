@@ -350,6 +350,15 @@
    "cifra_nel_gancio": true,
    "spec": "spec/2026-12-16-sei-nato-1950.py",
    "postId": "cmxadx4r908pnp88wvk35rkiz"
+  },
+  {
+   "data": "2026-12-07",
+   "ora": "12:00",
+   "trend": "Frosinone-Inter 4-4",
+   "tema": "TREND Frosinone-Inter 4-4 (5/12/2026, rimonta da 1-4): ricavi 2025/26 Inter 517,7 mln contro Frosinone 22,4 mln (in B) = 23 a 1; costo del personale 239,7 contro 19,9 (12 volte); in lire 1.002 contro 43 miliardi",
+   "cifra_nel_gancio": true,
+   "postId": "cmxbt9bot0008qc8qt8l4cbfy",
+   "spec": "spec/2026-12-07-frosinone-inter-23-a-1.py"
   }
  ]
 }
