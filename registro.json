@@ -359,6 +359,31 @@
    "cifra_nel_gancio": true,
    "postId": "cmxbt9bot0008qc8qt8l4cbfy",
    "spec": "spec/2026-12-07-frosinone-inter-23-a-1.py"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "12:00",
+   "trend": "Prima della Scala 2026 (Otello)",
+   "tema": "TREND Prima della Scala 2026, Otello: poltrona fino a 3.500 € (3.200 nel 2025) = 6.776.945 lire; gallerie 150-400, senza visibilità 50 (listino riportato dalla stampa); incasso Prima 2025 2.679.482 € record (ANSA)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-08-prima-scala-3500-euro.py",
+   "postId": "cmxd90hy102dvqc8qovcdxt5k"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "18:00",
+   "tema": "Serie Pensioni allora e oggi: trattamento minimo 10.000 lire al mese dal 1/7/1962 (L. 9/1963) = 149,08 € di oggi (Istat 28,8656); 1952 60.000 lire annue over 65 (L. 218/1952 art. 10); 2026 611,85 € (INPS): 4,1 volte",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-17-pensione-minima-10mila-lire-1962.py",
+   "postId": "cmxd90ikg02dwqc8q2co8qf7l"
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "18:00",
+   "tema": "Sei nato nel 1985? uovo 210 lire, latte 1.023, zucchero 1.282, pane 1.624, burro 7.647, salame 15.535 (24,15 € di oggi) (Istat tav. 21.3, coeff. 1985 3,0106)",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-18-classe-1985-uovo-210-lire.py",
+   "postId": "cmxd90j9s02dxqc8qi3h8g8j5"
   }
  ]
 }
