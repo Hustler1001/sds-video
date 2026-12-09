@@ -413,6 +413,31 @@
    "trend": "Napoli-Bruges (Champions League, 8/12/2026)",
    "spec": "spec/2026-12-09-napoli-bruges-champions-2-1-milioni.py",
    "postId": "cmxeo3j9v04gpqc8qfn1h1404"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "12:00",
+   "tema": "TREND Sanremo 2027 (annuncio Big 11/12): spot 15\" nella finale 2026 159.219 € (listino Rai Pubblicità riportato da ItaliaOggi) = 10.615 €/s = 308 milioni di lire; raccolta 2026 72 mln (+10%, Rai Pubblicità) = 139 miliardi di lire; share finale 68,8%; impatto 252 mln (stima EY)",
+   "cifra_nel_gancio": true,
+   "trend": "Sanremo 2027 (annuncio dei Big)",
+   "postId": "cmxg3qdbv0007le8u6ixk777j",
+   "spec": "spec/2026-12-10-sanremo-spot-159mila-euro.py"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "18:00",
+   "tema": "Serie Pensioni allora e oggi: 15 anni di contributi fino al 31/12/1992, poi 16-20 anni (D.Lgs. 503/1992 tab. B, 20 dal 2001; INPS circ. 16/2013); età 55/60 nel 1992, oggi 67 + 20",
+   "cifra_nel_gancio": true,
+   "postId": "cmxg3qe1t0008le8ukzam4y9f",
+   "spec": "spec/2026-12-19-pensione-15-anni-contributi.py"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "18:00",
+   "tema": "Libretto al portatore: saldo sotto 1.000 € dal 6/12/2011 (regolarizzare entro 31/3/2012, Poste), solo nominativi dal 4/7/2017, estinzione entro 31/12/2018, multa 250-500 € (MEF comunicato 187/2018)",
+   "cifra_nel_gancio": true,
+   "postId": "cmxg3qeqr0009le8u4ixkzoeo",
+   "spec": "spec/2026-12-20-libretto-al-portatore-500-euro.py"
   }
  ]
 }
