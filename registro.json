@@ -438,6 +438,32 @@
    "cifra_nel_gancio": true,
    "postId": "cmxg3qeqr0009le8u4ixkzoeo",
    "spec": "spec/2026-12-20-libretto-al-portatore-500-euro.py"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "12:00",
+   "tema": "TREND aumenti sigarette 11/12 (rincari solo sigaretti/sigari): MS 2.200 lire e Marlboro 3.350 lire dal 1/10/1991 (GU 21/10/1991, lire/kg conv. = 1.000 sigarette), oggi 5,80 e 6,30 € (listino ADM 6/5/2026); 2.200 lire 1991 = 2,44 € Istat, x2,4",
+   "cifra_nel_gancio": true,
+   "trend": "aumenti sigarette 11 dicembre 2026",
+   "postId": "cmxiyl5dd008uo88m784jdsup",
+   "spec": "spec/2026-12-12-sigarette-2200-lire-1991.py"
+  },
+  {
+   "data": "2026-12-21",
+   "ora": "18:00",
+   "tema": "Dal Mossa per mossa 1992 (mossa 2): prelievo 6 per mille sui depositi, DL 333/1992, saldi al 9/7/1992; 60.000 lire su 10 milioni = 63,18 € di oggi; gettito 5.300 miliardi",
+   "cifra_nel_gancio": true,
+   "da_documentario": "La lira contro i mercati nel 1992, mossa per mossa",
+   "postId": "cmxiyl5xa008vo88mp4o513su",
+   "spec": "spec/2026-12-21-prelievo-6-per-mille-1992.py"
+  },
+  {
+   "data": "2026-12-22",
+   "ora": "18:00",
+   "tema": "Serie Quanto valgono oggi X lire: busta di Natale 50.000 lire del 1975 = 321,65 € (Istat 12,456), 1985 77,75, 1995 46,09, 2001 40,05; cambio 25,82",
+   "cifra_nel_gancio": true,
+   "postId": "cmxiyl6l2008wo88mhixcv9az",
+   "spec": "spec/2026-12-22-busta-natale-50mila-lire.py"
   }
  ]
 }
