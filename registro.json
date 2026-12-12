@@ -464,6 +464,15 @@
    "cifra_nel_gancio": true,
    "postId": "cmxiyl6l2008wo88mhixcv9az",
    "spec": "spec/2026-12-22-busta-natale-50mila-lire.py"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "12:00",
+   "tema": "TREND prezzi benzina e gasolio (calo del petrolio): gasolio 2,158 €/l contro benzina 1,883 (MIMIT self 12/12/2026); gennaio 1996 benzina 1.751 lire, gasolio 1.411 (MASE DGSAIE): 340 lire in meno; accisa uguale 67,29 cent dal 1/1/2026; 1.411 lire 1996 = 1,25 € (Istat), gasolio +72%, benzina +21%",
+   "cifra_nel_gancio": true,
+   "spec": "spec/2026-12-13-gasolio-piu-caro-benzina.py",
+   "postId": "cmxkdwxyx00ikqp8a7ghjqfq5",
+   "trend": "prezzi benzina e gasolio in calo (dicembre 2026)"
   }
  ]
 }
